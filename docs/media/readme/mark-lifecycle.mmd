@@ -1,0 +1,30 @@
+flowchart TB
+  line["`**The planner draws a line in Revit**
+Each element it touches, per category, in path order`"]
+  write["`**NumberingScene.cs**
+Writes every instance Mark (001, 002, …) in one transaction`"]
+  forma["`**Autodesk Forma**
+Architecture and structure, published as two models`"]
+  dm["`**Data Management API**
+models.mjs: item, tip version, published viewable`"]
+  token["`**dashboard.mjs**
+Short-lived, view-only token for the browser`"]
+  viewer["`**APS Viewer SDK**
+viewer.js: both models in one view, on shared reference points`"]
+  fed["`**federation.js and sequence.js**
+Reads every element’s Mark; one Mark value is one step`"]
+  native["`**APS Viewer playback**
+native-playback.js: play, pause, reverse`"]
+  studio["`**Three.js studio**
+studio.js: the same steps, realistic, with sun and shadows`"]
+  line --> write --> forma --> dm --> viewer --> fed
+  token -.-> viewer
+  fed --> native
+  fed --> studio
+  linkStyle default stroke:#ffff00,stroke-width:2px
+  classDef revit fill:#000000,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+  classDef aps fill:#ffff00,stroke:#ffff00,color:#000000
+  classDef app fill:#141414,stroke:#5c5c5c,color:#ffffff
+  class line,write revit
+  class forma,dm,viewer aps
+  class token,fed,native,studio app

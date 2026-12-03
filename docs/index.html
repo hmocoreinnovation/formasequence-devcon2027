@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Your Construction Sequence in Revit. Play It Back with APS. · Hermosillo · DevCon 2027 class evidence</title>
+<meta name="description" content="We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Build Your Construction Sequence in Revit. Play It Back with APS.">
+<meta property="og:description" content="We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.">
+<meta property="og:image" content="https://formasequence-devcon2027.pages.dev/media/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath fill='%23ff0' d='M8 7h5v7h6V7h5v18h-5v-7h-6v7H8z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/artifakt-legend-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=daf7e540">
+<link rel="preload" href="assets/assemble3d.js?v=db1379c8" as="script">
+<script src="assets/site.js?v=5b647f10" defer></script>
+<script src="assets/assemble3d.js?v=db1379c8" defer></script>
+</head>
+<body>
+<a class="skip" href="#film">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="bar bar-over">
+  <div class="wrap bar-row">
+    <p class="brand"><span class="mark">HERMOSILLO</span><span class="sep" aria-hidden="true"></span><span class="event">Autodesk DevCon 2027 · Class proposal</span></p>
+    <a class="gh" href="https://github.com/hmocoreinnovation/formasequence-devcon2027"><span class="gh-pre">View the code on </span>GitHub<span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</header>
+<main id="main">
+
+  <section class="stage" data-signature="assemble" data-steps="0.3,0.8" aria-labelledby="stage-title">
+    <div class="stage-sticky">
+      <canvas class="sig" aria-hidden="true"></canvas>
+      <img class="stage-fallback" src="media/aps-viewer-playback.jpg" alt="" aria-hidden="true" decoding="async">
+      <div class="stage-shade" aria-hidden="true"></div>
+      <div class="stage-labels" aria-hidden="true"></div>
+      <div class="wrap stage-copy">
+        <p class="eyebrow">Forma Sequence · DevCon 2027 class evidence</p>
+        <h1 id="stage-title"><span class="w"><span>Build</span></span> <span class="w"><span>Your</span></span> <span class="w"><span>Construction</span></span> <span class="w"><span>Sequence</span></span> <span class="w"><span>in</span></span> <span class="w"><span>Revit.</span></span> <span class="w"><span>Play</span></span> <span class="w"><span>It</span></span> <span class="w"><span>Back</span></span> <span class="w"><span>with</span></span> <span class="w"><span>APS.</span></span></h1>
+        <p class="hook">We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.</p>
+        <p class="speaker">Luis Eduardo Cortés González, Hermosillo</p>
+      </div>
+      <ol class="wrap stage-captions"><li data-step="0"><span class="cap-n">01</span>In Revit, the planner draws a line through the model. Each element it touches gets the next Mark.</li><li data-step="1"><span class="cap-n">02</span>APS Viewer plays the Marks as steps: slab, columns, tilt-up walls, then the roof framing.</li><li data-step="2"><span class="cap-n">03</span>All 125 Marks placed, roof cut away. In the class, APS Viewer plays the same steps forwards and backwards.</li></ol>
+      <div class="wrap stage-ui">
+        <span class="stage-rail" aria-hidden="true"><i></i><i></i><i></i></span>
+        <button class="sig-toggle" type="button" hidden><span class="lt-icon" aria-hidden="true"></span><span class="lt-label">Pause animation</span></button>
+      </div>
+    </div>
+  </section>
+  <section class="intro">
+    <div class="wrap film reveal" id="film">
+      <p class="eyebrow">The class film</p>
+      <div class="film-frame">
+        <video controls preload="none" poster="media/poster.jpg" playsinline><source src="https://cdn.jsdelivr.net/gh/hmocoreinnovation/formasequence-devcon2027@main/docs/media/film.mp4" type="video/mp4"><source src="media/film.mp4" type="video/mp4">Your browser can't play this film.</video>
+        <button class="play" type="button" hidden><span class="play-disc" aria-hidden="true"></span><span class="play-label">Play the class film</span></button>
+      </div>
+      <p class="caption">Class film, 1 min 57 s: write the order as Revit Marks, play two published models in APS Viewer and back again, three more orders side by side, then the same sequence realistic in the browser.</p>
+    </div>
+    <div class="wrap built-row reveal" aria-labelledby="built-h">
+      <h2 id="built-h">Built with Autodesk Platform Services</h2>
+      <ul><li><span class="api-n">01</span><strong>Authentication API (v2)</strong><span>Mints a short-lived, view-only token (viewables:read) for the browser</span></li><li><span class="api-n">02</span><strong>Data Management API</strong><span>Resolves each ACC file to its latest version and published viewable</span></li><li><span class="api-n">03</span><strong>Viewer SDK</strong><span>Loads both models into one view on their shared reference points and plays the steps</span></li></ul>
+      <p class="stack">Revit add-in in C#; sequence viewer in Node.js and browser JavaScript with Three.js; Node tests</p>
+    </div>
+  </section>
+
+  <nav class="toc" aria-label="On this page">
+    <div class="wrap toc-row"><a href="#film">Film</a><a href="#about">The class</a><a href="#teaches">What it teaches</a><a href="#flow">How it fits</a><a href="#shots">Screenshots</a><a href="#repo">Code</a><a href="#refs">References</a><a class="toc-gh" href="https://github.com/hmocoreinnovation/formasequence-devcon2027">GitHub<span class="arrow" aria-hidden="true">↗</span></a></div>
+  </nav>
+  <div class="col">
+    <section aria-labelledby="about" class="reveal"><h2 id="about">About the class</h2><p class="lede">We’ll show how our numbering tool writes the planned order into Revit, then how the APS Viewer SDK brings both published models together. Three.js renders the same sequence as a realistic 3D view you can pause, reverse and inspect. Today, the viewer places unmarked elements by construction stage, elevation and bay. Our next step is to use AI to predict where those elements belong in the build, learning from the marked ones.</p></section>
+    <section aria-labelledby="teaches"><h2 id="teaches" class="reveal">What the class teaches</h2><ol class="objectives">
+      <li class="objective reveal">
+        <span class="num" aria-hidden="true">01</span>
+        <div class="objective-body">
+          <p class="objective-text">Write the planned sequence into Revit instance Marks and use the APS Viewer SDK to play two published models together.</p>
+          <p class="chip chip-code">Proven in code</p>
+          <figure class="proof reveal">
+            <figcaption><span class="proof-cap">Writes each element’s place in the sequence into its instance Mark, in one Revit transaction.</span><span class="proof-tools"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/revit-numbering/NumberingScene.cs#L100-L117"><code>NumberingScene.cs</code> · lines 100-117<span class="arrow" aria-hidden="true">↗</span></a><button class="copy" type="button" aria-live="polite" hidden>Copy</button></span></figcaption>
+            <pre tabindex="0" aria-label="NumberingScene.cs, lines 100 to 117"><code><span class="ln" data-line="100"><span class="k">using</span> <span class="k">var</span> t = <span class="k">new</span> Transaction(doc, <span class="s">&quot;Number by Line&quot;</span>);</span><span class="ln" data-line="101">t.Start();</span><span class="ln" data-line="102">progress?.Plan(<span class="k">new</span> PhaseEstimate(<span class="s">&quot;numbering.save&quot;</span>, numbered.Count));</span><span class="ln" data-line="103">progress?.Begin(<span class="k">new</span> ProgressStage(<span class="s">&quot;Writing Marks&quot;</span>, Total: numbered.Count, EstimateKey: <span class="s">&quot;numbering.write&quot;</span>, EstimateUnits: numbered.Count));</span><span class="ln" data-line="104"><span class="k">foreach</span> (<span class="k">var</span> n <span class="k">in</span> numbered)</span><span class="ln" data-line="105">{</span><span class="ln" data-line="106">    <span class="k">if</span> (progress?.CancelRequested == <span class="k">true</span>) { t.RollBack(); <span class="k">throw</span> <span class="k">new</span> ProgressCancelledException(); }</span><span class="ln" data-line="107">    <span class="k">var</span> e = doc.GetElement(<span class="k">new</span> ElementId(n.Id));</span><span class="ln" data-line="108">    <span class="k">var</span> p = e == <span class="k">null</span> ? <span class="k">null</span> : MarkParameter(e);</span><span class="ln" data-line="109">    <span class="k">string</span>? error = p == <span class="k">null</span> ? <span class="s">&quot;No Mark parameter&quot;</span> : p.IsReadOnly ? <span class="s">&quot;Mark is read-only&quot;</span> : <span class="k">null</span>;</span><span class="ln" data-line="110">    <span class="k">if</span> (error == <span class="k">null</span>)</span><span class="ln" data-line="111">    {</span><span class="ln" data-line="112">        <span class="k">try</span> { <span class="k">if</span> (!p!.Set(n.Mark)) error = <span class="s">&quot;Revit refused the value&quot;</span>; }</span><span class="ln" data-line="113">        <span class="k">catch</span> (Exception ex) { error = ex.Message; }</span><span class="ln" data-line="114">    }</span><span class="ln" data-line="115">    results.Add(<span class="k">new</span> MarkWrite(n.Id, n.Category, n.Mark, error));</span><span class="ln" data-line="116">    progress?.Report(results.Count);</span><span class="ln" data-line="117">}</span></code></pre>
+          </figure>
+          <ul class="files" aria-label="Files that prove it">
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/revit-numbering/NumberingScene.cs"><span class="file-row"><code class="file">NumberingScene.cs</code><span class="meta">C# · 221 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">revit-numbering/</span></a><span class="why">Everything the numbering tool reads from or writes to Revit: the elements in the view, the planner’s clicked path, and each element’s instance Mark, written in one transaction.</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/revit-numbering/Core/LineNumbering.cs"><span class="file-row"><code class="file">LineNumbering.cs</code><span class="meta">C# · 150 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">revit-numbering/Core/</span></a><span class="why">Finds the elements the planner's line touches and gives each its Mark in order along the line (001, 002, …).</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/models.mjs"><span class="file-row"><code class="file">models.mjs</code><span class="meta">JavaScript · 31 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/</span></a><span class="why">Resolves both ACC items to their published viewables through the Data Management API (item tip, version, derivative).</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/dashboard.mjs"><span class="file-row"><code class="file">dashboard.mjs</code><span class="meta">JavaScript · 66 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/</span></a><span class="why">Mints a short-lived, view-only APS token (viewables:read) for the browser; credentials stay on the server.</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/src/viewer.js"><span class="file-row"><code class="file">viewer.js</code><span class="meta">JavaScript · 387 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/src/</span></a><span class="why">Starts the APS Viewer SDK and loads both models into one view on their shared Revit reference points.</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/src/federation.js"><span class="file-row"><code class="file">federation.js</code><span class="meta">JavaScript · 200 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/src/</span></a><span class="why">Builds one federation from both models and reads every element's Mark to choose its step.</span></li>
+          </ul>
+        </div>
+      </li>
+      <li class="objective reveal">
+        <span class="num" aria-hidden="true">02</span>
+        <div class="objective-body">
+          <p class="objective-text">Pause and reverse the same construction step in APS Viewer and the realistic Three.js view to check what was built.</p>
+          <p class="chip chip-code">Proven in code</p>
+          <figure class="proof reveal">
+            <figcaption><span class="proof-cap">Seeks forward or backward: shows or hides whole steps in the APS Viewer, in batches.</span><span class="proof-tools"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/web/sequence.js#L80-L96"><code>sequence.js</code> · lines 80-96<span class="arrow" aria-hidden="true">↗</span></a><button class="copy" type="button" aria-live="polite" hidden>Copy</button></span></figcaption>
+            <pre tabindex="0" aria-label="sequence.js, lines 80 to 96"><code><span class="ln" data-line="80"><span class="k">export</span> <span class="k">function</span> seek(viewer, model, root, steps, previous, next) {</span><span class="ln" data-line="81">  <span class="k">if</span> (previous === <span class="k">null</span>) {</span><span class="ln" data-line="82">    viewer.clearSelection();</span><span class="ln" data-line="83">    viewer.isolate([], model);</span><span class="ln" data-line="84">    viewer.hide(root, model);</span><span class="ln" data-line="85">    previous = <span class="n">0</span>;</span><span class="ln" data-line="86">  }</span><span class="ln" data-line="87">  <span class="k">const</span> action = next &gt;= previous ? <span class="s">'show'</span> : <span class="s">'hide'</span>;</span><span class="ln" data-line="88">  <span class="k">let</span> batch = [];</span><span class="ln" data-line="89">  <span class="k">for</span> (<span class="k">let</span> i = Math.min(previous, next); i &lt; Math.max(previous, next); i++) {</span><span class="ln" data-line="90">    <span class="k">for</span> (<span class="k">const</span> id <span class="k">of</span> steps[i].ids) {</span><span class="ln" data-line="91">      batch.push(id);</span><span class="ln" data-line="92">      <span class="k">if</span> (batch.length === <span class="n">2000</span>) { viewer[action](batch, model); batch = []; }</span><span class="ln" data-line="93">    }</span><span class="ln" data-line="94">  }</span><span class="ln" data-line="95">  <span class="k">if</span> (batch.length) viewer[action](batch, model);</span><span class="ln" data-line="96">}</span></code></pre>
+          </figure>
+          <ul class="files" aria-label="Files that prove it">
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/web/sequence.js"><span class="file-row"><code class="file">sequence.js</code><span class="meta">JavaScript · 156 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/web/</span></a><span class="why">The step model shared by both views: makes the steps, seeks forward and backward, and times the reveal.</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/src/native-playback.js"><span class="file-row"><code class="file">native-playback.js</code><span class="meta">JavaScript · 110 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/src/</span></a><span class="why">Plays, pauses and reverses the steps inside APS Viewer, holding the last complete frame while the next one draws.</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/src/studio.js"><span class="file-row"><code class="file">studio.js</code><span class="meta">JavaScript · 606 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/src/</span></a><span class="why">The realistic Three.js view of the same published geometry: each element is revealed along its own shape, step by step, with sky, materials and sun shadows.</span></li>
+            <li class="reveal"><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/blob/main/sequence-viewer/test/sequence.test.mjs"><span class="file-row"><code class="file">sequence.test.mjs</code><span class="meta">JavaScript · 100 lines</span><span class="arrow" aria-hidden="true">↗</span></span><span class="dir">sequence-viewer/test/</span></a><span class="why">Node tests for step order, seeking both ways, and resolving each model to its own derivative.</span></li>
+          </ul>
+        </div>
+      </li>
+      <li class="objective reveal">
+        <span class="num" aria-hidden="true">03</span>
+        <div class="objective-body">
+          <p class="objective-text">Design a test for AI-predicted steps by hiding known Revit Marks and comparing predictions with the planner’s order.</p>
+          <p class="chip chip-next">Next step: proposed test, no code yet</p>
+          <p class="note">The class presents this as the next step. The film shows the proposed test as an illustration; there are no prediction results yet.</p>
+        </div>
+      </li>
+    </ol></section>
+    <section aria-labelledby="flow"><h2 id="flow" class="reveal">How it fits together</h2><ol class="flow reveal"><li class="step s0"><strong>Revit</strong><span>The numbering tool writes the order as instance Marks</span></li><li class="step s1"><strong>Autodesk Forma</strong><span>Architecture and structure, published as two models</span></li><li class="step s2"><strong>APS Data Management</strong><span>Finds each model's published viewable</span></li><li class="step s3"><strong>APS Viewer SDK</strong><span>Lines both models up and reads every Mark</span></li><li class="step s4"><strong>Three.js</strong><span>The same sequence, realistic, pause and reverse</span></li></ol></section>
+    <section aria-labelledby="shots"><h2 id="shots" class="reveal">Screenshots</h2>
+      <figure class="shot reveal"><div class="shot-frame"><img src="media/how-it-works.jpg" alt="Diagram from the class film: Revit, where the planner writes the build order as instance Marks; Autodesk Forma, with architecture and structure published as two models; the APS Viewer SDK, which lines both models up and reads every Mark; and Press play, where elements appear step by step in Mark order." width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 1</span>From Revit Marks to a building you can play.</figcaption></figure>
+      <figure class="shot reveal"><div class="shot-frame"><img src="media/aps-viewer-playback.jpg" alt="Two federated Revit models in APS Viewer, partway through the construction sequence: the main building is up while foundations and columns elsewhere on the site are still appearing. The playback bar shows the step playing now." width="1520" height="668" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 2</span>APS Viewer, partway through the sequence. Each step is one Mark.</figcaption></figure>
+      <figure class="shot reveal"><div class="shot-frame"><img src="media/next-step-ai-test.jpg" alt="Card from the class film titled Hide Marks the planner wrote. Predict them. Compare. A row of Marks 0401 to 0410, with three of them hidden and predicted, drawn as an illustration." width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 3</span>The next step, as proposed: hide known Marks, predict them, compare with the planner's order. No results yet.</figcaption></figure>
+    </section>
+    <section aria-labelledby="repo" class="reveal"><h2 id="repo">What's in this repository</h2>
+      <table class="folders"><thead><tr><th scope="col">Path</th><th scope="col">What it is</th></tr></thead><tbody><tr><td><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/tree/main/revit-numbering"><code>revit-numbering</code></a></td><td>From the Revit add-in: the numbering command that writes instance Marks, its ordering core and its unit tests (C#).</td></tr><tr><td><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/tree/main/sequence-viewer"><code>sequence-viewer</code></a></td><td>The sequence viewer (Node and browser JavaScript): a local server for ACC lookups and tokens, the APS Viewer playback, the Three.js realistic view, and tests.</td></tr></tbody></table>
+      <p class="fine">This repository is evidence for a class proposal, not a product. It holds a curated selection of the real source files behind the class. Identifiers are read from environment variables such as <code>ACC_PROJECT_ID</code> or replaced with placeholders, and credentials are read from the environment.</p>
+    </section>
+    <section aria-labelledby="refs"><h2 id="refs" class="reveal">References</h2><ol class="refs"><li class="reveal"><span class="ref-src">Autodesk Platform Services</span><a href="https://aps.autodesk.com/en/docs/oauth/v2/developers_guide/overview/">Authentication API (OAuth 2.0) developer’s guide&nbsp;<span class="arrow" aria-hidden="true">↗</span></a></li><li class="reveal"><span class="ref-src">Autodesk Platform Services</span><a href="https://aps.autodesk.com/en/docs/data/v2/overview/">Data Management API overview&nbsp;<span class="arrow" aria-hidden="true">↗</span></a></li><li class="reveal"><span class="ref-src">Autodesk Platform Services</span><a href="https://aps.autodesk.com/en/docs/viewer/v7/developers_guide/overview/">Viewer SDK developer’s guide&nbsp;<span class="arrow" aria-hidden="true">↗</span></a></li><li class="reveal"><span class="ref-src">Autodesk</span><a href="https://help.autodesk.com/view/RVT/2026/ENU/?guid=Revit_API_Revit_API_Developers_Guide_html">Revit API developer’s guide&nbsp;<span class="arrow" aria-hidden="true">↗</span></a></li><li class="reveal"><span class="ref-src">three.js</span><a href="https://threejs.org/docs/">three.js documentation&nbsp;<span class="arrow" aria-hidden="true">↗</span></a></li></ol></section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">More from Hermosillo at DevCon 2027</h2><ul><li><a class="rel-title" href="https://immersiveviewer-devcon2027.pages.dev">Immersive Viewer: Create Forma Issues Inside Unreal Engine with the Model Coordination API&nbsp;<span class="arrow" aria-hidden="true">→</span></a><a class="rel-code" href="https://github.com/hmocoreinnovation/immersiveviewer-devcon2027">Code on GitHub</a></li><li><a class="rel-title" href="https://formaspatialgraph-devcon2027.pages.dev">Forma Spatial Graph: Spot Red Flags in Autodesk Forma with 2D and 3D Activity Embeddings&nbsp;<span class="arrow" aria-hidden="true">→</span></a><a class="rel-code" href="https://github.com/hmocoreinnovation/formasptialgraph-devcon2027">Code on GitHub</a></li></ul></nav>
+    <div class="foot-row"><p>Shared as evidence for an Autodesk DevCon 2027 class proposal. © Hermosillo. No license is granted.</p><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027">hmocoreinnovation/formasequence-devcon2027</a></div>
+  </div>
+</footer>
+</body>
+</html>
