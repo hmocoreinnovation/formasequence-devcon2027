@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Build Your Construction Sequence in Revit. Play It Back with APS. · Hermosillo · DevCon 2027 class evidence</title>
-<meta name="description" content="We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.">
+<meta name="description" content="Imagine your project leads could press play and watch an entire warehouse go up in the correct construction sequence in Revit.">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Build Your Construction Sequence in Revit. Play It Back with APS.">
-<meta property="og:description" content="We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.">
+<meta property="og:description" content="Imagine your project leads could press play and watch an entire warehouse go up in the correct construction sequence in Revit.">
 <meta property="og:image" content="https://formasequence-devcon2027.pages.dev/media/poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath fill='%23ff0' d='M8 7h5v7h6V7h5v18h-5v-7h-6v7H8z'/%3E%3C/svg%3E">
@@ -38,7 +38,7 @@
       <div class="wrap stage-copy">
         <p class="eyebrow">Forma Sequence · DevCon 2027 class evidence</p>
         <h1 id="stage-title"><span class="w"><span>Build</span></span> <span class="w"><span>Your</span></span> <span class="w"><span>Construction</span></span> <span class="w"><span>Sequence</span></span> <span class="w"><span>in</span></span> <span class="w"><span>Revit.</span></span> <span class="w"><span>Play</span></span> <span class="w"><span>It</span></span> <span class="w"><span>Back</span></span> <span class="w"><span>with</span></span> <span class="w"><span>APS.</span></span></h1>
-        <p class="hook">We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.</p>
+        <p class="hook">Imagine your project leads could press play and watch an entire warehouse go up in the correct construction sequence in Revit.</p>
         <p class="speaker">Luis Eduardo Cortés González, Hermosillo</p>
       </div>
       <ol class="wrap stage-captions"><li data-step="0"><span class="cap-n">01</span>In Revit, the planner draws a line through the model. Each element it touches gets the next Mark.</li><li data-step="1"><span class="cap-n">02</span>APS Viewer plays the Marks as steps: slab, columns, tilt-up walls, then the roof framing.</li><li data-step="2"><span class="cap-n">03</span>All 125 Marks placed, roof cut away. In the class, APS Viewer plays the same steps forwards and backwards.</li></ol>
@@ -111,7 +111,7 @@
         <div class="objective-body">
           <p class="objective-text">Design a test for AI-predicted steps by hiding known Revit Marks and comparing predictions with the planner’s order.</p>
           <p class="chip chip-next">Next step: proposed test, no code yet</p>
-          <p class="note">The class presents this as the next step. The film shows the proposed test as an illustration; there are no prediction results yet.</p>
+          <p class="note">The class presents this as the next step, still in development, shown as a work-in-progress demo. AI acts only as a construction sequence auditor and suggester: it proposes a step for each unmarked element and the planner accepts or corrects it. The film shows the proposed test as an illustration; there are no prediction results yet.</p>
         </div>
       </li>
     </ol></section>
@@ -119,7 +119,7 @@
     <section aria-labelledby="shots"><h2 id="shots" class="reveal">Screenshots</h2>
       <figure class="shot reveal"><div class="shot-frame"><img src="media/how-it-works.jpg" alt="Diagram from the class film: Revit, where the planner writes the build order as instance Marks; Autodesk Forma, with architecture and structure published as two models; the APS Viewer SDK, which lines both models up and reads every Mark; and Press play, where elements appear step by step in Mark order." width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 1</span>From Revit Marks to a building you can play.</figcaption></figure>
       <figure class="shot reveal"><div class="shot-frame"><img src="media/aps-viewer-playback.jpg" alt="Two federated Revit models in APS Viewer, partway through the construction sequence: the main building is up while foundations and columns elsewhere on the site are still appearing. The playback bar shows the step playing now." width="1520" height="668" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 2</span>APS Viewer, partway through the sequence. Each step is one Mark.</figcaption></figure>
-      <figure class="shot reveal"><div class="shot-frame"><img src="media/next-step-ai-test.jpg" alt="Card from the class film titled Hide Marks the planner wrote. Predict them. Compare. A row of Marks 0401 to 0410, with three of them hidden and predicted, drawn as an illustration." width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 3</span>The next step, as proposed: hide known Marks, predict them, compare with the planner's order. No results yet.</figcaption></figure>
+      <figure class="shot reveal"><div class="shot-frame"><img src="media/next-step-ai-test.jpg" alt="Card from the class film titled Hide Marks the planner wrote. Predict them. Compare. A row of Marks 0401 to 0410, with three of them hidden and predicted, drawn as an illustration." width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption><span class="fig">Fig. 3</span>The next step, still in development: AI only as a sequence auditor and suggester. Hide known Marks, predict them, compare with the planner's order. No results yet.</figcaption></figure>
     </section>
     <section aria-labelledby="repo" class="reveal"><h2 id="repo">What's in this repository</h2>
       <table class="folders"><thead><tr><th scope="col">Path</th><th scope="col">What it is</th></tr></thead><tbody><tr><td><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/tree/main/revit-numbering"><code>revit-numbering</code></a></td><td>From the Revit add-in: the numbering command that writes instance Marks, its ordering core and its unit tests (C#).</td></tr><tr><td><a href="https://github.com/hmocoreinnovation/formasequence-devcon2027/tree/main/sequence-viewer"><code>sequence-viewer</code></a></td><td>The sequence viewer (Node and browser JavaScript): a local server for ACC lookups and tokens, the APS Viewer playback, the Three.js realistic view, and tests.</td></tr></tbody></table>

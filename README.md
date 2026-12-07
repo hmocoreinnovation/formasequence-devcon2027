@@ -3,7 +3,7 @@
 
 <a href="https://formasequence-devcon2027.pages.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/banner.jpg"><img src="docs/media/banner.webp" alt="Build Your Construction Sequence in Revit. Play It Back with APS." width="100%"></picture></a>
 
-**We wanted our planners to press play and watch an entire warehouse go up in the order they drew in Revit.**
+**Imagine your project leads could press play and watch an entire warehouse go up in the correct construction sequence in Revit.**
 
 <a href="https://formasequence-devcon2027.pages.dev"><img src="docs/media/readme/btn-site.png" alt="Open the landing page" height="44"></a>&nbsp;&nbsp;<a href="https://formasequence-devcon2027.pages.dev/#film"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/readme/btn-film-dark.png"><img src="docs/media/readme/btn-film-light.png" alt="Watch the class film" height="44"></picture></a>
 
@@ -178,7 +178,7 @@ sequence-viewer/
 <td width="50%" valign="top"><img src="docs/media/readme/fig-2.jpg" alt="Two federated Revit models in APS Viewer, partway through the construction sequence: the main building is up while foundations and columns elsewhere on the site are still appearing. The playback bar shows the step playing now." width="100%"><br><sub><b>Fig. 2</b> APS Viewer, partway through the sequence. Each step is one Mark.</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><img src="docs/media/readme/fig-3.jpg" alt="Card from the class film titled Hide Marks the planner wrote. Predict them. Compare. A row of Marks 0401 to 0410, with three of them hidden and predicted, drawn as an illustration." width="100%"><br><sub><b>Fig. 3</b> The next step, as proposed: hide known Marks, predict them, compare with the planner's order. No results yet.</sub></td>
+<td colspan="2" valign="top"><img src="docs/media/readme/fig-3.jpg" alt="Card from the class film titled Hide Marks the planner wrote. Predict them. Compare. A row of Marks 0401 to 0410, with three of them hidden and predicted, drawn as an illustration." width="100%"><br><sub><b>Fig. 3</b> The next step, still in development: AI only as a sequence auditor and suggester. Hide known Marks, predict them, compare with the planner's order. No results yet.</sub></td>
 </tr>
 </table>
 
